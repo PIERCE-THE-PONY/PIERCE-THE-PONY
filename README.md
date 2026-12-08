@@ -7,7 +7,7 @@
              width="60">
       </a>
       <br>
-      <sub>click to nominate</sub>
+      <sub>click to nominate & info</sub>
     </td>
   </tr>
 </table>
@@ -21,7 +21,7 @@
 
 <br clear="left">
 <p align="center">
-  <sub>me</sub>
+  <a href="https://github.com/radiantcity"><em><sub>doll face</sub></em></a>
 </p>
 <p align="center">
   <a href="https://ibb.co/WvckBPdK">
@@ -31,5 +31,17 @@
   </a>
 </p>
 <p align="center">
-  user
+  <a href="https://github.com/faintangel"><em>@faintangel</em></a><em> has pierced <strong>Joey Jordison</strong> from <strong>Slipknot (band)</strong> !</em>
+<p align="center">
+  <a href="https://github.com/infinitesources"><em>@infinitesources</em></a><em> has pierced <strong>Chino Moreno</strong> from <strong>Deftones (band)</strong> !</em>
+</p>
+</p>
+<p align="center">
+  <a href="https://github.com/NikaMokochi"><em>@NikaMokochi</em></a><em> has pierced <strong>Pizza Guy</strong> from <strong>Pizza Game beta (Roblox)</strong> !</em>
+</p>
+<p align="center">
+  <a href="https://github.com/radiantcity"><em>@radiantcity</em></a><em> has pierced <strong>Iqie</strong> from <strong>Insomniacks (band)</strong> !</em>
+</p>
+<p align="center">
+  <a href="https://github.com/wes-borland"><em>@wes-borland</em></a><em> has pierced <strong>Wes Borland</strong> from <strong>Limp Bizkit (band)</strong> !</em>
 </p>
