@@ -20,7 +20,9 @@
 </a>
 
 <br clear="left">
-
+<p align="center">
+  <sub>me</sub>
+</p>
 <p align="center">
   <a href="https://ibb.co/WvckBPdK">
     <img src="https://i.ibb.co/N2L9WmkY/Untitled134-20261209022830.png"
@@ -29,5 +31,5 @@
   </a>
 </p>
 <p align="center">
-  <sub>user</sub>
+  user
 </p>
