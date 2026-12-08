@@ -30,23 +30,23 @@
          width="300">
   </a>
 </p>
-<p align="center">
-  <a href="https://github.com/faintangel"><em><sub>@faintangel</sub></em></a><em><sub> has pierced <strong>Joey Jordison</strong> from <strong>Slipknot (band)</strong> !</sub></em>
-<p align="center">
-  <a href="https://github.com/infinitesources"><em><sub>@infinitesources</sub></em></a><em><sub> has pierced <strong>Chino Moreno</strong> from <strong>Deftones (band)</strong> !</sub></em>
+<p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/faintangel"><em><sub>@faintangel</sub></em></a><em><sub> has pierced <strong>Joey Jordison</strong> from <strong>Slipknot (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
+<p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/infinitesources"><em><sub>@infinitesources</sub></em></a><em><sub> has pierced <strong>Chino Moreno</strong> from <strong>Deftones (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
 </p>
-<p align="center">
-  <a href="https://github.com/NikaMokochi"><em><sub>@NikaMokochi</sub></em></a><em><sub> has pierced <strong>Pizza Guy</strong> from <strong>Pizza Game beta (roblox)</strong> !</sub></em>
+<p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/NikaMokochi"><em><sub>@NikaMokochi</sub></em></a><em><sub> has pierced <strong>Pizza Guy</strong> from <strong>Pizza Game beta (roblox)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
-<p align="center">
-  <a href="https://github.com/radiantcity"><em><sub>@radiantcity</sub></em></a><em><sub> has pierced <strong>Iqie</strong> from <strong>Insomniacks (band)</strong> !</sub></em>
+<p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/radiantcity"><em><sub>@radiantcity</sub></em></a><em><sub> has pierced <strong>Iqie</strong> from <strong>Insomniacks (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
-<p align="center">
-  <a href="https://github.com/wes-borland"><em><sub>@wes-borland</sub></em></a><em><sub> has pierced <strong>Wes Borland</strong> from <strong>Limp Bizkit (band)</strong> !</sub></em>
+<p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/wes-borland"><em><sub>@wes-borland</sub></em></a><em><sub> has pierced <strong>Wes Borland</strong> from <strong>Limp Bizkit (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
 <p align="center">
   <a href="https://ibb.co/WvckBPdK">
-    <img src="https://i.ibb.co/N2L9WmkY/Untitled134-20261209022830.png"
+   <img src="https://i.ibb.co/N2L9WmkY/Untitled134-20261209022830.png"
          alt="Untitled134"
          width="300">
