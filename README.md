@@ -28,6 +28,8 @@
     <img src="https://i.ibb.co/N2L9WmkY/Untitled134-20261209022830.png"
          alt="Untitled134"
          width="300">
+<p align="center">
+  <em><sub>last update :: 2:20 a.m , thu , 10 dec</sub></em>
   </a>
 </p>
 <p align="center"><em><sub>☥ㅤ</sub></em>
