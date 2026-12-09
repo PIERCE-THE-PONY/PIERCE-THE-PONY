@@ -43,6 +43,9 @@
   <a href="https://github.com/radiantcity"><em><sub>@radiantcity</sub></em></a><em><sub> has pierced <strong>Iqie</strong> from <strong>Insomniacks (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
 <p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/TheLongLongHoliday"><em><sub>@TheLongLongHoliday</sub></em></a><em><sub> has pierced <strong>Lt. Commander Data</strong> from <strong>Star Trek</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
+</p>
+<p align="center"><em><sub>☥ㅤ</sub></em>
   <a href="https://github.com/wes-borland"><em><sub>@wes-borland</sub></em></a><em><sub> has pierced <strong>Wes Borland</strong> from <strong>Limp Bizkit (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
 <p align="center">
