@@ -29,7 +29,7 @@
          alt="Untitled134"
          width="300">
 <p align="center">
-  <em><sub>last update :: 2:20 a.m , thu , 10 dec (gmt+8)</sub></em>
+  <em><sub>last update :: 9:24 p.m , thu , 10 dec (gmt+8)</sub></em>
   </a>
 </p>
 <p align="center"><em><sub>☥ㅤ</sub></em>
