@@ -37,6 +37,8 @@
 <p align="center"><em><sub>☥ㅤ</sub></em>
   <a href="https://github.com/infinitesources"><em><sub>@infinitesources</sub></em></a><em><sub> has pierced <strong>Chino Moreno</strong> from <strong>Deftones (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
+<p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/ivokltz"><em><sub>@ivokltz</sub></em></a><em><sub> has pierced <strong>Tom Kaulitz</strong> from <strong>Tokio Hotel (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
 <p align="center"><em><sub>☥ㅤ</sub></em>
   <a href="https://github.com/NikaMokochi"><em><sub>@NikaMokochi</sub></em></a><em><sub> has pierced <strong>Pizza Guy</strong> from <strong>Pizza Game beta (roblox)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
