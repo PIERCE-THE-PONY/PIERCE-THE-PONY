@@ -29,7 +29,7 @@
          alt="Untitled134"
          width="300">
 <p align="center">
-  <em><sub>last update :: 9:24 p.m , thu , 10 dec (gmt+8)</sub></em>
+  <em><sub>last update :: 9:44 p.m , tue , 22 dec (gmt+8)</sub></em>
   </a>
 </p>
 <p align="center"><em><sub>☥ㅤ</sub></em>
@@ -42,6 +42,9 @@
 </p>
 <p align="center"><em><sub>☥ㅤ</sub></em>
   <a href="https://github.com/NikaMokochi"><em><sub>@NikaMokochi</sub></em></a><em><sub> has pierced <strong>Pizza Guy</strong> from <strong>Pizza Game beta</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
+</p>
+<p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/Ollivanderslast"><em><sub>@Ollivanderslast</sub></em></a><em><sub> has pierced <strong>Neville Longbottom</strong> from <strong>Harry Potter</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
 <p align="center"><em><sub>☥ㅤ</sub></em>
   <a href="https://github.com/radiantcity"><em><sub>@radiantcity</sub></em></a><em><sub> has pierced <strong>Iqie</strong> from <strong>Insomniacks (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
