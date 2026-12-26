@@ -29,8 +29,11 @@
          alt="Untitled134"
          width="300">
 <p align="center">
-  <em><sub>last update :: 9:44 p.m , tue , 22 dec (gmt+8)</sub></em>
+  <em><sub>last update :: 03:21 a.m , sun , 27 dec (gmt+8)</sub></em>
   </a>
+</p>
+<p align="center"><em><sub>☥ㅤ</sub></em>
+  <a href="https://github.com/deanwnchstr"><em><sub>@deanwnchstr</sub></em></a><em><sub> has pierced <strong>Dean Winchester</strong> from <strong>Supernatural</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
 </p>
 <p align="center"><em><sub>☥ㅤ</sub></em>
   <a href="https://github.com/faintangel"><em><sub>@faintangel</sub></em></a><em><sub> has pierced <strong>Joey Jordison</strong> from <strong>Slipknot (band)</strong></sub></em><em><sub>ㅤ.ᐟ</sub></em>
